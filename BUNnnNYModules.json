@@ -1,0 +1,14 @@
+{
+    "modules": [
+        {
+            "id": "avatar-animator",
+            "name": "Avatar Animator",
+            "version": "1.0.0",
+            "minToolVersion": "1.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Avatar_Animator/releases/download/avatar-animator-v1.0.0/BUNnnNY_AvatarAnimator-1.0.0.unitypackage",
+            "sha256": "4c7466038c6f8d00967229254f07dcc1a37c673ab5825f1a1c98156dd01bc6da",
+            "folder": "Assets/BUNnnNY1004/BUNnnNY_Unity_MV_Tool/BUNnnNY_AvatarAnimator",
+            "size": 84093
+        }
+    ]
+}
