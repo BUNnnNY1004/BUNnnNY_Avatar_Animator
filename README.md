@@ -4,7 +4,7 @@ Installable modules for **BUNnnNY Tool** (Unity). Modules are not part of the ba
 
 | Module | Version | What it does |
 |---|---|---|
-| Avatar Animator | 1.0.0 | Humanoid pose editing and keys in the AE Timeline |
+| Avatar Animator | 1.1.0 (needs BUNnnNY Tool 1.4.2+) | Humanoid pose editing and keys in the AE Timeline: FK keys, Graph Editor, MotionGraph on keys |
 
 ## Install (in Unity)
 **BUNnnNY/Modules…** (or the Toolbox **Modules** button) → click the module tile. Update and Remove are on the same tile.
