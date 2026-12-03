@@ -3,12 +3,12 @@
         {
             "id": "avatar-animator",
             "name": "Avatar Animator",
-            "version": "1.0.0",
-            "minToolVersion": "1.0.0",
-            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Avatar_Animator/releases/download/avatar-animator-v1.0.0/BUNnnNY_AvatarAnimator-1.0.0.unitypackage",
-            "sha256": "4c7466038c6f8d00967229254f07dcc1a37c673ab5825f1a1c98156dd01bc6da",
+            "version": "1.1.0",
+            "minToolVersion": "1.4.2",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Avatar_Animator/releases/download/avatar-animator-v1.1.0/BUNnnNY_AvatarAnimator-1.1.0.unitypackage",
+            "sha256": "35a0b36a8d8c660649c9abb808460d146cc708f5bab5e51ca9aafe8d068e8f9e",
             "folder": "Assets/BUNnnNY1004/BUNnnNY_Unity_MV_Tool/BUNnnNY_AvatarAnimator",
-            "size": 84093
+            "size": 213982
         }
     ]
 }
