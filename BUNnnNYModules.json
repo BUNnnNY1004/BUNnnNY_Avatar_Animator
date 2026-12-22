@@ -19,6 +19,16 @@
             "sha256": "7ba72339ff1ae60534a1c03b06d66bcee73099b19ee3bbe102f1e34c87d53f19",
             "folder": "Assets/BUNnnNY1004/BUNnnNY_Unity_MV_Tool/BUNnnNY_Illust_Module",
             "size": 85596
+        },
+        {
+            "id": "3d-builder",
+            "name": "3D Builder",
+            "version": "1.0.0",
+            "minToolVersion": "1.9.20",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Avatar_Animator/releases/download/3d-builder-v1.0.0/BUNnnNY_3DBuilder-1.0.0.unitypackage",
+            "sha256": "077f162857e0b838d0a9429196eb82694169e9090c4003acc6f41f1a6edc2040",
+            "folder": "Assets/BUNnnNY1004/BUNnnNY_Unity_MV_Tool/BUNnnNY_3DBuilder",
+            "size": 116033
         }
     ]
 }
