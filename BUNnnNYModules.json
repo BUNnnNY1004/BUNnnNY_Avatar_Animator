@@ -1,16 +1,6 @@
 {
     "modules": [
         {
-            "id": "avatar-animator",
-            "name": "Avatar Animator",
-            "version": "1.1.0",
-            "minToolVersion": "1.4.2",
-            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Avatar_Animator/releases/download/avatar-animator-v1.1.0/BUNnnNY_AvatarAnimator-1.1.0.unitypackage",
-            "sha256": "35a0b36a8d8c660649c9abb808460d146cc708f5bab5e51ca9aafe8d068e8f9e",
-            "folder": "Assets/BUNnnNY1004/BUNnnNY_Unity_MV_Tool/BUNnnNY_AvatarAnimator",
-            "size": 213982
-        },
-        {
             "id": "illust",
             "name": "Illust Tool",
             "version": "1.0.0",
@@ -29,6 +19,16 @@
             "sha256": "077f162857e0b838d0a9429196eb82694169e9090c4003acc6f41f1a6edc2040",
             "folder": "Assets/BUNnnNY1004/BUNnnNY_Unity_MV_Tool/BUNnnNY_3DBuilder",
             "size": 116033
+        },
+        {
+            "id": "avatar-animator",
+            "name": "Animator",
+            "version": "1.2.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Avatar_Animator/releases/download/avatar-animator-v1.2.0/BUNnnNY_AvatarAnimator-1.2.0.unitypackage",
+            "sha256": "a92c4b3f863a3dd869276f1b705aa20b2a7916eb48674ffb8eda7aa46cdddfd0",
+            "folder": "Assets/BUNnnNY1004/BUNnnNY_Unity_MV_Tool/BUNnnNY_AvatarAnimator",
+            "size": 244807
         }
     ]
 }
