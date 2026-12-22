@@ -9,6 +9,16 @@
             "sha256": "35a0b36a8d8c660649c9abb808460d146cc708f5bab5e51ca9aafe8d068e8f9e",
             "folder": "Assets/BUNnnNY1004/BUNnnNY_Unity_MV_Tool/BUNnnNY_AvatarAnimator",
             "size": 213982
+        },
+        {
+            "id": "illust",
+            "name": "Illust Tool",
+            "version": "1.0.0",
+            "minToolVersion": "1.9.20",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Avatar_Animator/releases/download/illust-v1.0.0/BUNnnNY_Illust_Module-1.0.0.bunnnnymodule",
+            "sha256": "7ba72339ff1ae60534a1c03b06d66bcee73099b19ee3bbe102f1e34c87d53f19",
+            "folder": "Assets/BUNnnNY1004/BUNnnNY_Unity_MV_Tool/BUNnnNY_Illust_Module",
+            "size": 85596
         }
     ]
 }
