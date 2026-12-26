@@ -23,12 +23,12 @@
         {
             "id": "3d-builder",
             "name": "3D Builder",
-            "version": "1.1.0",
+            "version": "1.2.0",
             "minToolVersion": "1.9.20",
-            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Avatar_Animator/releases/download/3d-builder-v1.1.0/BUNnnNY_3DBuilder-1.1.0.unitypackage",
-            "sha256": "a5ff19305024079d897ca85844dd2e3e249a26433a3ec663523eac7d8182739a",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Avatar_Animator/releases/download/3d-builder-v1.2.0/BUNnnNY_3DBuilder-1.2.0.unitypackage",
+            "sha256": "22345cda3121f67594d395d27aa6678a7cb71ef5fb49d7b9ece3963b9a19da4f",
             "folder": "Assets/BUNnnNY1004/BUNnnNY_Unity_MV_Tool/BUNnnNY_3DBuilder",
-            "size": 135618
+            "size": 148394
         }
     ]
 }
